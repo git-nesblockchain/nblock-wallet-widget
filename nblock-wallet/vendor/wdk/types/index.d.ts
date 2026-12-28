@@ -1,0 +1,10 @@
+export { default } from "./src/wdk.js";
+export type IWalletAccount = import("./src/wdk.js").IWalletAccount;
+export type IWalletAccountReadOnly = import("@tetherto/wdk-wallet").IWalletAccountReadOnly;
+export type FeeRates = import("./src/wdk.js").FeeRates;
+export type MiddlewareFunction = import("./src/wdk.js").MiddlewareFunction;
+export type MiddlewareContext = import("./src/wdk.js").MiddlewareContext;
+export type IWalletAccountWithProtocols = import("./src/wallet-account-with-protocols.js").IWalletAccountWithProtocols;
+export type Protocol = import("./src/wallet-account-with-protocols.js").Protocol;
+export type ProtocolConstructor<A extends any[]> = import("./src/wallet-account-with-protocols.js").ProtocolConstructor<A>;
+export type WdkAccount = import("./src/wdk.js").WdkAccount;
